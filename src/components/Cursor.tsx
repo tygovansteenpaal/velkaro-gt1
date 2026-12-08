@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 
-/** A round cursor that grows over links, buttons and scenes. */
 export default function Cursor() {
   const ref = useRef<HTMLDivElement>(null)
   const [big, setBig] = useState(false)

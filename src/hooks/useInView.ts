@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 
-/** True once the element has scrolled into view. */
 export function useInView<T extends Element>(threshold = 0.3) {
   const ref = useRef<T>(null)
   const [inView, setInView] = useState(false)

@@ -1,4 +1,3 @@
-// VELKARO and the GT-1 are fictional. Every figure and price below is invented.
 
 export const img = (file: string) => `${import.meta.env.BASE_URL}images/${file}`
 

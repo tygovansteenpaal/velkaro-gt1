@@ -17,7 +17,6 @@ export default function App() {
   const [ready, setReady] = useState(false)
   const [accent, setAccent] = useState<Accent>(accents[0])
 
-  // The chosen light accent recolours the whole page through one CSS variable.
   useEffect(() => {
     document.documentElement.style.setProperty('--accent', accent.color)
   }, [accent])

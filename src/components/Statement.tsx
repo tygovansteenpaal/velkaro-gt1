@@ -5,7 +5,6 @@ const text = 'Built for long roads, empty dunes and the last light over the Nort
 const words = text.split(' ')
 const accentWords = /dunes|North|Sea/
 
-/** Words light up one by one as they pass two thirds of the screen. */
 export default function Statement() {
   const refs = useRef<(HTMLSpanElement | null)[]>([])
   const [lit, setLit] = useState(0)

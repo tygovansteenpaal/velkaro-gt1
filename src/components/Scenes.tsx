@@ -17,7 +17,6 @@ function Scene({ scene, setRef }: { scene: (typeof scenes)[number]; setRef: (el:
   )
 }
 
-/** Sticky cards: each one shrinks and darkens while the next slides over it. */
 export default function Scenes() {
   const cards = useRef<(HTMLDivElement | null)[]>([])
 

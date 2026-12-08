@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react'
 
-/** Twinkling stars drifting left, with a glow in the current accent colour. */
 export default function Starfield() {
   const ref = useRef<HTMLCanvasElement>(null)
 

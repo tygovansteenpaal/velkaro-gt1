@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react'
 
-/** Splits each line into letters with a staggered delay; the CSS animates them in when "show" is set. */
 export default function SplitText({ lines, show, as: Tag = 'h1', className = '' }: {
   lines: (string | { accent: string })[]
   show: boolean

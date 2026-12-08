@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 
-/** Counts from 0 to the target with an ease-out curve once started. */
 export function useCountUp(target: number, start: boolean, duration = 1500) {
   const [value, setValue] = useState(0)
 

@@ -6,7 +6,6 @@
   a { color:inherit; text-decoration:none; }
   .br::before { content:"[ "; } .br::after { content:" ]"; }
 
-  /* Header: bracket nav + logo mark */
   .site-header { position:fixed; inset:0 0 auto 0; display:flex; justify-content:space-between; align-items:center; padding:16px 20px; z-index:60; mix-blend-mode:difference; }
   .mark { font-family:'Syne'; font-weight:800; font-size:22px; letter-spacing:.18em; display:flex; align-items:center; gap:10px; }
   .mark img { width:38px; height:38px; border-radius:50%; object-fit:cover; }
@@ -15,12 +14,10 @@
   .pill { background:rgba(40,40,40,.6); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,.12); border-radius:40px; padding:11px 22px; font:600 11px 'Inter'; letter-spacing:.06em; cursor:pointer; color:#fff; transition:background .3s,color .3s; }
   .pill:hover { background:#fff; color:#000; }
 
-  /* Loader */
   .loader { position:fixed; inset:0; z-index:100; background:#000; display:flex; align-items:center; justify-content:center; transition:opacity .8s, visibility .8s; }
   .loader .n { font:900 clamp(60px,14vw,220px) 'Inter Tight'; letter-spacing:-.05em; color:var(--accent); }
   .loader.hide { opacity:0; visibility:hidden; }
 
-  /* Hero: starfield canvas + studio photo + split letters */
   .hero { height:100vh; position:relative; overflow:hidden; }
   .stars { position:absolute; inset:0; width:100%; height:100%; }
   .hero .car { position:absolute; right:-4vw; bottom:4vh; width:78vw; max-width:1300px; aspect-ratio:16/9; background:url(/velkaro-gt1/images/studio.jpg) center/cover; -webkit-mask-image:radial-gradient(ellipse 60% 60% at 55% 55%, #000 45%, transparent 75%); mask-image:radial-gradient(ellipse 60% 60% at 55% 55%, #000 45%, transparent 75%); transform:translateX(12vw); opacity:0; transition:transform 1.8s cubic-bezier(.2,.8,.2,1), opacity 1.4s; }
@@ -35,7 +32,6 @@
   .hero .cta { position:absolute; right:5vw; bottom:7vh; z-index:3; background:#fff; color:#000; padding:17px 30px; font:600 11px 'Inter'; letter-spacing:.06em; border:0; cursor:pointer; }
   .hero .cta:hover { background:var(--accent); color:#fff; }
 
-  /* Klinkvuist statement */
   .statement { padding:24vh 5vw 18vh; position:relative; }
   .statement .mono { position:absolute; right:-6vw; top:6vh; font-family:'Instrument Serif'; font-size:70vh; line-height:.7; color:#0f0f0f; pointer-events:none; z-index:0; }
   .statement p { position:relative; font-family:'Instrument Serif'; text-transform:uppercase; font-size:clamp(46px,8vw,130px); line-height:.9; }
@@ -43,12 +39,10 @@
   .statement p span.lit { color:#fff; }
   .statement p span.lit.acc { color:var(--accent); }
 
-  /* Marquee band (Wobblequill) */
   .band { transform:rotate(-3deg); background:var(--accent); color:#000; padding:10px 0; overflow:hidden; width:110vw; margin:0 0 0 -5vw; transition:background .6s; }
   .band .track { display:flex; gap:40px; width:max-content; animation:mq 26s linear infinite; font:900 18px 'Inter Tight'; text-transform:uppercase; }
   @keyframes mq { to { transform:translateX(-50%); } }
 
-  /* Specs (KADER counters + staircase) */
   .specs { padding:16vh 5vw 10vh; display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
   .specs div { border-top:1px solid #333; padding-top:14px; }
   .specs .n { font:900 clamp(54px,7vw,120px) 'Inter Tight'; letter-spacing:-.05em; line-height:.9; }
@@ -56,7 +50,6 @@
   .specs .l { font:700 11px 'Inter Tight'; text-transform:uppercase; margin-top:8px; color:#aaa; }
   .note { padding:0 5vw; font-size:11px; color:#666; }
 
-  /* Sticky stacked scenes (Wobblequill) */
   .scenes { padding:14vh 5vw 4vh; }
   .scenes h2 { font-family:'Syne'; font-weight:800; font-size:clamp(80px,16vw,260px); text-align:center; line-height:1; background:linear-gradient(100deg,#fff 10%,#888 45%,#2a2a2a 85%); -webkit-background-clip:text; background-clip:text; color:transparent; margin-bottom:6vh; }
   .scene { position:sticky; top:10vh; height:80vh; border-radius:22px; overflow:hidden; margin-bottom:8vh; transform-origin:center top; background:#111; }
@@ -67,14 +60,12 @@
   .scene .lab p { max-width:340px; font-size:14px; line-height:1.6; color:#ddd; }
   .scene .tag { position:absolute; top:22px; left:30px; font:700 10px 'Inter Tight'; text-transform:uppercase; background:#000; padding:4px 8px; }
 
-  /* Night (Sterrewad) */
   .night { position:relative; height:140vh; }
   .night .sticky { position:sticky; top:0; height:100vh; overflow:hidden; display:grid; grid-template-columns:1fr 1fr; align-items:center; padding:0 5vw; gap:5vw; }
   .night img { width:100%; max-height:84vh; object-fit:cover; aspect-ratio:9/16; justify-self:end; max-width:430px; box-shadow:0 0 120px rgba(120,170,255,.25); }
   .night h2 { font-weight:200; font-size:clamp(34px,4.4vw,70px); line-height:1.05; text-transform:uppercase; }
   .night p { font-weight:300; color:#aaa; line-height:1.7; margin-top:20px; max-width:420px; }
 
-  /* Configurator */
   .config { padding:14vh 5vw; display:grid; grid-template-columns:1.4fr 1fr; gap:5vw; align-items:center; }
   .stage { position:relative; aspect-ratio:16/10; border-radius:22px; overflow:hidden; background:#0a0a0a; }
   .stage .glow { position:absolute; inset:0; background:radial-gradient(circle at 50% 80%, var(--accent), transparent 60%); opacity:.45; transition:background .6s; }
@@ -91,7 +82,6 @@
   .price { font:900 44px 'Inter Tight'; letter-spacing:-.03em; }
   .price small { display:block; font:400 12px 'Inter'; color:#777; letter-spacing:0; margin-top:6px; }
 
-  /* Detail duo */
   .duo { display:grid; grid-template-columns:1fr 1fr; gap:16px; padding:0 5vw 14vh; }
   .duo figure { overflow:hidden; border-radius:16px; position:relative; }
   .duo img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; transition:transform 1s; }
