@@ -1,10 +1,10 @@
-# ORVEL GT-1
+# VELKARO GT-1
 
-A concept site for the **ORVEL GT-1**, a fictional electric grand tourer. The brand, the car, the figures and the prices are all made up.
+A concept site for the **VELKARO GT-1**, a fictional electric grand tourer. The brand, the car, the figures and the prices are all made up.
 
-**Live:** https://tygovansteenpaal.github.io/orvel-gt1/
+**Live:** https://tygovansteenpaal.github.io/velkaro-gt1/
 
-![ORVEL GT-1](public/images/studio.jpg)
+![VELKARO GT-1](public/images/studio.jpg)
 
 ## Stack
 

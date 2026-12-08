@@ -5,9 +5,9 @@ export default function Footer() {
     <footer>
       <div className="about">
         <h4>A car that does not exist, yet</h4>
-        <p>ORVEL is a fictional electric car brand. This site is a design study that mixes a starfield hero, bracketed navigation, oversized serif statements, counters, stacked scroll scenes and a live configurator.</p>
+        <p>VELKARO is a fictional electric car brand. This site is a design study that mixes a starfield hero, bracketed navigation, oversized serif statements, counters, stacked scroll scenes and a live configurator.</p>
       </div>
-      <div className="big">ORVEL</div>
+      <div className="big">VELKARO</div>
       <div className="row">
         <span>Concept site by Tygo van Steenpaal, built with React</span>
         <span><a href={repo} target="_blank" rel="noopener">Source on GitHub →</a></span>

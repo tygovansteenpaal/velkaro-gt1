@@ -1,4 +1,4 @@
-// ORVEL and the GT-1 are fictional. Every figure and price below is invented.
+// VELKARO and the GT-1 are fictional. Every figure and price below is invented.
 
 export const img = (file: string) => `${import.meta.env.BASE_URL}images/${file}`
 
@@ -37,4 +37,4 @@ export const wheels: Choice[] = [
 ]
 export const basePrice = 129000
 
-export const repo = 'https://github.com/tygovansteenpaal/orvel-gt1'
+export const repo = 'https://github.com/tygovansteenpaal/velkaro-gt1'

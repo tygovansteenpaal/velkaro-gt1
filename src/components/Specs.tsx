@@ -19,7 +19,7 @@ export default function Specs() {
       <section className="specs" id="specs" ref={ref}>
         {specs.map((s) => <Spec key={s.label} {...s} start={inView} />)}
       </section>
-      <p className="note">ORVEL and the GT-1 are a fictional concept. All figures on this page are invented for this design study.</p>
+      <p className="note">VELKARO and the GT-1 are a fictional concept. All figures on this page are invented for this design study.</p>
     </>
   )
 }
